@@ -65,48 +65,19 @@
     min-width:0;
 }
 
-.logo-text{
-    overflow:hidden;
-}
-
-.logo-text{
-    white-space:nowrap;
-    overflow:hidden;
-    text-overflow:ellipsis;
-}
-
-.logo-text small{
-    white-space:nowrap;
-    overflow:hidden;
-    text-overflow:ellipsis;
-}
-
-.nav-inner{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    gap:10px;
-}
-
-.hamburger{
-    flex-shrink:0;
-}
-
-}
-
-@media (max-width:900px){
-
-.logo span:last-child{
+.logo > span:last-child{
     display:none;
 }
 
-.logo{
-    width:auto;
-    gap:0;
+.nav-inner{
+    padding:0 16px;
 }
 
-.logo-mark{
-    margin-right:0;
+.hamburger{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-shrink:0;
 }
 
 }

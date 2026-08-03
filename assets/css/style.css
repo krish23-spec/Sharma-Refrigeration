@@ -109,7 +109,8 @@ section{padding:6rem 0;position:relative}
 }
 .navbar.scrolled{background:rgba(255,255,255,.9);border-bottom-color:var(--border);box-shadow:var(--shadow-sm)}
 .nav-inner{display:flex;align-items:center;justify-content:space-between;height:100%;max-width:var(--container);margin:0 auto;padding:0 24px}
-.logo{display:flex;align-items:center;gap:.65rem;font-weight:700;font-size:1.05rem;letter-spacing:-.01em}
+.logo{display:flex;align-items:center;gap:.65rem;font-weight:700;font-size:1.05rem;  flex:1;
+  min-width:0;letter-spacing:-.01em}
 .logo-mark{
   width:38px;height:38px;border-radius:11px;
   background:linear-gradient(135deg,var(--primary),var(--accent));
@@ -117,30 +118,7 @@ section{padding:6rem 0;position:relative}
   box-shadow:0 6px 16px rgba(15,98,254,.35);
 }
 .logo small{display:block;font-weight:400;font-size:.7rem;color:var(--gray);letter-spacing:.05em}
-.logo{
-    display:flex;
-    align-items:center;
-    gap:12px;
-    min-width:0;
-    flex:1;
-}
-
-.logo-text{
-    display:flex;
-    flex-direction:column;
-    min-width:0;
-}
-
-.logo-text{
-    font-size:1.75rem;
-    font-weight:700;
-    line-height:1.1;
-}
-
-.logo-text small{
-    font-size:.85rem;
-}
-
+.logo > span:last-child{min-width:0;display:flex;flex-direction:column;}
 .nav-links{display:flex;align-items:center;gap:2rem}
 .nav-links a{
   font-size:.92rem;font-weight:500;color:var(--text);
