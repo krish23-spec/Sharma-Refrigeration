@@ -57,12 +57,11 @@
   .timeline{grid-template-columns:1fr}
 }
 
-
 @media (max-width:900px){
 
 .logo{
-    flex:1;
-    min-width:0;
+    flex:none;
+    width:auto;
 }
 
 .logo > span:last-child{
@@ -70,14 +69,7 @@
 }
 
 .nav-inner{
-    padding:0 16px;
-}
-
-.hamburger{
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    flex-shrink:0;
+    justify-content:space-between;
 }
 
 }
