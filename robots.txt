@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /404.html
+
+Sitemap: https://sharma-refrigeration-air.grexa.site/sitemap.xml
